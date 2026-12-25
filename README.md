@@ -11,7 +11,7 @@
   &nbsp;
   <a href="https://instagram.com/Legitti"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-legitti-000000?style=flat-square&labelColor=F9B420"></a>
   &nbsp;
-  <a href="https://steamcommunity.com/id/Legitti"><img alt="Steam" src="https://img.shields.io/badge/X-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
+  <a href="https://steamcommunity.com/id/Legitti"><img alt="Steam" src="https://img.shields.io/badge/Steam-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
 </p>
 
 <p align="center">
