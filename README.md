@@ -20,12 +20,6 @@
 
 I'm Legitti, a music producer and web developer based in Europe. I work across dubstep, EDM, classical, ambient, hip-hop, and soundtracks, usually starting at the piano, and I keep it clean and minimal. Simplicity is where most of the beauty lives.
 
-### Selected
-
-| | |
-| **[legitti.com](https://legitti.com)** | The site. Player, gallery, and the front door. |
-| **[Weather by Legitti](https://github.com/Legitti/Weather-by-Legitti)** | AMOLED weather for Android. Rust and Java. No ads, no tracking. English and Finnish. |
-
 ### Some Music
 
 Beautiful Scene · Broken · Better Days · Higher Ends · Novocain · Love
