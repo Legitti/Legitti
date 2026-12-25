@@ -23,7 +23,6 @@ I'm Legitti, a music producer and web developer based in Europe. I work across d
 ### Selected
 
 | | |
-| --- | --- |
 | **[legitti.com](https://legitti.com)** | The site. Player, gallery, and the front door. |
 | **[Weather by Legitti](https://github.com/Legitti/Weather-by-Legitti)** | AMOLED weather for Android. Rust and Java. No ads, no tracking. English and Finnish. |
 
