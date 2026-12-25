@@ -13,7 +13,7 @@
   &nbsp;
   <a href="https://x.com/Legitti"><img alt="X" src="https://img.shields.io/badge/X-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
 </p>
-### Weather by Legitti
+
 <p align="center">
 <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png" alt="HTML tutorial"></a>
 </p>
