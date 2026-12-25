@@ -5,8 +5,6 @@
 <p align="center">
   <a href="https://legitti.com"><img alt="Website" src="https://img.shields.io/badge/Website-legitti.com-000000?style=flat-square&labelColor=F9B420"></a>
   &nbsp;
-  <a href="https://blog.legitti.com"><img alt="Blog" src="https://img.shields.io/badge/Blog-notes-000000?style=flat-square&labelColor=F9B420"></a>
-  &nbsp;
   <a href="https://soundcloud.com/Legitti"><img alt="SoundCloud" src="https://img.shields.io/badge/SoundCloud-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
   &nbsp;
   <a href="https://youtube.com/Legitti"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
