@@ -18,10 +18,8 @@
 <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png" alt="HTML tutorial"></a>
 </p>
 <p align="center">I'm Legitti, a music producer and web developer based in Europe.<br>Simplicity is where most of the beauty lives.</p></å>
-### Some Music
-<p align="center">
-Beautiful Scene · Broken · Better Days · Higher Ends · Novocain<br>
 
-All of it is on [SoundCloud](https://soundcloud.com/Legitti) and [YouTube](https://youtube.com/Legitti).</p>
+<p align="center">
+Beautiful Scene · Broken · Better Days · Higher Ends · Novocain<br>All of it is on [SoundCloud](https://soundcloud.com/Legitti) and [YouTube](https://youtube.com/Legitti).</p>
 
 <p align="center"><sub>© Legitti · <a href="mailto:legitti@legitti.com">legitti@legitti.com</a></sub></p>
