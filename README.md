@@ -9,7 +9,7 @@
   &nbsp;
   <a href="https://youtube.com/Legitti"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
   &nbsp;
-  <a href="https://instagram.com/Legitti"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-legitti-000000?style=flat-square&labelColor=F9B420"></a>
+  <a href="https://instagram.com/Legitti"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
   &nbsp;
   <a href="https://steamcommunity.com/id/Legitti"><img alt="Steam" src="https://img.shields.io/badge/Steam-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
 </p>
