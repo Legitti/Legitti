@@ -17,6 +17,5 @@
 <p align="center">
 <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png" alt="HTML tutorial"></a>
 </p>
-<p align="center">I'm Legitti, a music producer and web developer based in Europe.<br>Simplicity is where most of the beauty lives.</p></å>
 
 <p align="center"><sub>© Legitti · <a href="mailto:legitti@legitti.com">legitti@legitti.com</a></sub></p>
