@@ -17,7 +17,7 @@
 <p align="center">
 <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png" alt="HTML tutorial"></a>
 </p>
-<center>I'm Legitti, a music producer and web developer based in Europe. I work across dubstep, EDM, classical, ambient, hip-hop, and soundtracks, usually starting at the piano, and I keep it clean and minimal. Simplicity is where most of the beauty lives.
+<p align="center">I'm Legitti, a music producer and web developer based in Europe. I work across dubstep, EDM, classical, ambient, hip-hop, and soundtracks, usually starting at the piano, and I keep it clean and minimal. Simplicity is where most of the beauty lives.</p></å>
 
 ### Some Music
 
@@ -25,4 +25,4 @@ Beautiful Scene · Broken · Better Days · Higher Ends · Novocain
 
 All of it is on [SoundCloud](https://soundcloud.com/Legitti) and [YouTube](https://youtube.com/Legitti).
 
-<p align="center"><sub>© Legitti · <a href="mailto:legitti@legitti.com">legitti@legitti.com</a></sub></p></center>
+<p align="center"><sub>© Legitti · <a href="mailto:legitti@legitti.com">legitti@legitti.com</a></sub></p>
