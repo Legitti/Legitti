@@ -19,7 +19,4 @@
 </p>
 <p align="center">I'm Legitti, a music producer and web developer based in Europe.<br>Simplicity is where most of the beauty lives.</p></å>
 
-<p align="center">
-Beautiful Scene · Broken · Better Days · Higher Ends · Novocain<br>All of it is on [SoundCloud](https://soundcloud.com/Legitti) and [YouTube](https://youtube.com/Legitti).</p>
-
 <p align="center"><sub>© Legitti · <a href="mailto:legitti@legitti.com">legitti@legitti.com</a></sub></p>
