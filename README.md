@@ -19,9 +19,8 @@
 </p>
 
 I'm Legitti, a music producer and web developer based in Europe. I work across dubstep, EDM, classical, ambient, hip-hop, and soundtracks, usually starting at the piano, and I keep it clean and minimal. Simplicity is where most of the beauty lives.
-<img src="[/shared-assets/images/examples/grapefruit-slice.jpg"
-  alt="Grapefruit slice atop a pile of other slices](https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png)"/>
-https://github.com/Legitti/Weather-by-Legitti/blob/main/docs/images/cover-fc244353a6.png?raw=true
+
+<img src="https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png"/>
 
 ### Some Music
 
