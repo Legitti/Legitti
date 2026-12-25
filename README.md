@@ -13,8 +13,8 @@
   &nbsp;
   <a href="https://x.com/Legitti"><img alt="X" src="https://img.shields.io/badge/X-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
 </p>
-
-<p align="center">### Weather by Legitti
+### Weather by Legitti
+<p align="center">
 <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png" alt="HTML tutorial"></a>
 </p>
 <center>I'm Legitti, a music producer and web developer based in Europe. I work across dubstep, EDM, classical, ambient, hip-hop, and soundtracks, usually starting at the piano, and I keep it clean and minimal. Simplicity is where most of the beauty lives.
