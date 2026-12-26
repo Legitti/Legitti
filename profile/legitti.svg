@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="394" viewBox="0 0 1300 394" fill="#F9B420" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" rx="24" fill="#000000"/>
+<clipPath id="frame"><rect width="100%" height="100%" rx="24"/></clipPath><g clip-path="url(#frame)"><defs>
+<linearGradient id="foil" x2="95%" y2="44%">
+<stop stop-color="#35240b"/><stop offset=".23" stop-color="#F9B420"/><stop offset=".46" stop-color="#4f3306"/><stop offset=".62" stop-color="#281800"/><stop offset=".87" stop-color="#F9B420"/><stop offset="1" stop-color="#493211"/>
+</linearGradient></defs>
+<g transform="translate(957 197) rotate(-24)" stroke="url(#foil)" fill="none">
+<circle r="91.0" stroke-width="2" opacity="1"/>
+<circle r="94.7" stroke-width="1" opacity="0.7"/>
+<circle r="98.4" stroke-width="1" opacity="0.7"/>
+<circle r="102.1" stroke-width="1" opacity="0.7"/>
+<circle r="105.8" stroke-width="1" opacity="0.7"/>
+<circle r="109.5" stroke-width="1" opacity="0.7"/>
+<circle r="113.2" stroke-width="1" opacity="0.7"/>
+<circle r="116.9" stroke-width="1" opacity="0.7"/>
+<circle r="120.6" stroke-width="1" opacity="0.7"/>
+<circle r="124.3" stroke-width="1" opacity="0.7"/>
+<circle r="128.0" stroke-width="1" opacity="0.7"/>
+<circle r="131.7" stroke-width="1" opacity="0.7"/>
+<circle r="135.4" stroke-width="1" opacity="0.7"/>
+<circle r="139.1" stroke-width="2" opacity="1"/>
+<circle r="142.8" stroke-width="1" opacity="0.7"/>
+<circle r="146.5" stroke-width="1" opacity="0.7"/>
+<circle r="150.2" stroke-width="1" opacity="0.7"/>
+<circle r="153.9" stroke-width="1" opacity="0.7"/>
+<circle r="157.6" stroke-width="1" opacity="0.7"/>
+<circle r="161.3" stroke-width="1" opacity="0.7"/>
+<circle r="165.0" stroke-width="1" opacity="0.7"/>
+<circle r="168.7" stroke-width="1" opacity="0.7"/>
+<circle r="172.4" stroke-width="1" opacity="0.7"/>
+<circle r="176.1" stroke-width="1" opacity="0.7"/>
+<circle r="179.8" stroke-width="1" opacity="0.7"/>
+<circle r="183.5" stroke-width="1" opacity="0.7"/>
+<circle r="187.2" stroke-width="2" opacity="1"/>
+<circle r="190.9" stroke-width="1" opacity="0.7"/>
+<circle r="194.6" stroke-width="1" opacity="0.7"/>
+<circle r="198.3" stroke-width="1" opacity="0.7"/>
+<circle r="202.0" stroke-width="1" opacity="0.7"/>
+<circle r="205.7" stroke-width="1" opacity="0.7"/>
+<circle r="209.4" stroke-width="1" opacity="0.7"/>
+<circle r="213.1" stroke-width="1" opacity="0.7"/>
+<circle r="216.8" stroke-width="1" opacity="0.7"/>
+<circle r="220.5" stroke-width="1" opacity="0.7"/>
+<circle r="224.2" stroke-width="1" opacity="0.7"/>
+<circle r="227.9" stroke-width="1" opacity="0.7"/>
+<circle r="231.6" stroke-width="1" opacity="0.7"/>
+<circle r="235.3" stroke-width="2" opacity="1"/>
+<circle r="239.0" stroke-width="1" opacity="0.7"/>
+<circle r="242.7" stroke-width="1" opacity="0.7"/>
+<circle r="246.4" stroke-width="1" opacity="0.7"/>
+<circle r="250.1" stroke-width="1" opacity="0.7"/>
+<circle r="253.8" stroke-width="1" opacity="0.7"/>
+<circle r="257.5" stroke-width="1" opacity="0.7"/>
+<circle r="261.2" stroke-width="1" opacity="0.7"/>
+<circle r="264.9" stroke-width="1" opacity="0.7"/>
+<circle r="268.6" stroke-width="1" opacity="0.7"/>
+<circle r="272.3" stroke-width="1" opacity="0.7"/>
+<circle r="276.0" stroke-width="1" opacity="0.7"/>
+<circle r="279.7" stroke-width="1" opacity="0.7"/>
+</g>
+<circle cx="957" cy="197" r="80"/>
+<circle cx="957" cy="197" r="69" fill="none" stroke="#000" opacity=".5"/>
+<circle cx="957" cy="197" r="11" fill="black"/>
+<g transform="translate(59 73) scale(1.18)"><path class="logo-mark" transform="translate(1 1) scale(0.73596)" d="M85.944,89.723c-12.28-2.17-20.91,4.77-21.39,16.28c-0.49,11.51,11.89,11.83,14.48,5.52c2.56-6.23-1.99-11.67-8.43-10.55c2.24-4.61,12.57-4.25,15.18,4.7c2.5,8.55-3.3,17.06-17.64,15.73c-15.19-1.42-30.99-8.76-30.99-8.76s1.64-5.22,2.43-9.07c17.67-1.95,30.379-14.393,28.37-29.02c-1.547-11.262-9.26-15.08-18.46-15.9c0,0,1.99-11,2.73-14.49c-9.71,3.49-13.22,6.98-13.56,8.31c-0.33,1.32-1.54,7.61-1.54,7.61c0.05-0.01,0.1-0.03,0.15-0.04c-11.37,3.97-16.93,16.16-8.82,20.23c1.24-8.09,4.96-16,15.78-15.84c10.82,0.16,12.925,8.249,12.44,16.15c-0.484,7.885-5.17,15.67-15.99,17.29c1.93-10.34,6.3-29.73,6.3-29.73s-11.56-0.57-13.18,6.53c-1.61,7.11-4.76,23.2-4.76,23.2c-11.95-2.75-21.45-15.09-13.59-30.68c8.69-17.23,27.81-22.67,44.71-30.37c16.89-7.7,22.24-21.61,16.68-29.95c-5.56-8.34-18.82-7.06-26.1,3c-7.27,10.05-9.37,29.5-9.37,29.5c-36.89,14.29-44.16,35.73-37.58,49.71c6.62,14.06,24.34,13.89,24.34,13.89s-1.02,3.71-1.71,5.84c-7.78-2.1-17.3-0.05-19.1,7.89c-1.68,7.46,4.54,13.45,14.27,12.19c9.73-1.26,13.62-11.38,13.62-11.38s5.76,3.1,24.31,8.59c21.14,6.26,34.37,0.16,39.88-10.05C104.914,105.843,98.264,91.893,85.944,89.723zM66.044,11.533c6.39-0.17,8.35,5.73,3.28,11.13c-5.08,5.41-11.31,9.01-15.07,10.49C55.564,23.813,59.654,11.693,66.044,11.533zM15.694,121.563c-4.74-0.96-4.47-11.01,9.1-7.28C23.724,118.163,20.304,122.493,15.694,121.563z"/><path fill="white" transform="translate(90.794 78.000) scale(0.08112 -0.08112)" d="M80 715V0H450V143H223V715H80Z"/><path fill="white" transform="translate(139.709 78.000) scale(0.08112 -0.08112)" d="M450 0V143H223V286H411V429H223V572H438V715H80V0H450Z"/><path fill="white" transform="translate(189.516 78.000) scale(0.08112 -0.08112)" d="M596 44V358H451V143C438 141 424 139 411 139C135 139 122 566 411 576C487 578 533 562 561 550L578 695C565 699 496 724 411 721C-85 703 -61 -4 411 -4C479 -4 541 13 596 44Z"/><path fill="white" transform="translate(253.032 78.000) scale(0.08112 -0.08112)" d="M223 0V715H80V0H223Z"/><path fill="white" transform="translate(286.615 78.000) scale(0.08112 -0.08112)" d="M341 0V572H519V714H20V572H198V0H341Z"/><path fill="white" transform="translate(339.910 78.000) scale(0.08112 -0.08112)" d="M341 0V572H519V714H20V572H198V0H341Z"/><path fill="white" transform="translate(393.205 78.000) scale(0.08112 -0.08112)" d="M223 0V715H80V0H223Z"/><path class="logo-dot" transform="translate(426.788 78.000) scale(0.08112 -0.08112)" d="M110 154C2 154 2 -7 110 -7C217 -7 220 154 110 154Z"/></g>
+<text x="66" y="249" fill="white" font-size="32">Music producer, web developer &amp; gamer</text>
+<text x="66" y="324" font-size="24" letter-spacing="4" font-weight="bold">LEGITTI.COM</text>
+<path d="M288 324l18-18m-16 0h16v16" stroke="#F9B420" stroke-width="3" fill="none"/></g>
+</svg>

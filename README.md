@@ -1,19 +1,21 @@
 <p align="center">
-  <img src="profile/banner.png" width="100%" alt="Legitti. Music, web, and apps.">
+  <a href="https://legitti.com/"><img src="profile/legitti.svg" width="100%" alt="Legitti — Music producer, web developer and gamer. Visit Legitti.com"></a>
 </p>
 
 <p align="center">
-  <a href="https://legitti.com"><img alt="Website" src="https://img.shields.io/badge/Website-Legitti.com-000000?style=flat-square&labelColor=F9B420"></a>
-  &nbsp;
-  <a href="https://youtube.com/Legitti"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
-  &nbsp;
-  <a href="https://soundcloud.com/Legitti"><img alt="SoundCloud" src="https://img.shields.io/badge/SoundCloud-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
-  &nbsp;
-  <a href="https://instagram.com/Legitti"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
-  &nbsp;
-  <a href="https://steamcommunity.com/id/Legitti"><img alt="Steam" src="https://img.shields.io/badge/Steam-Legitti-000000?style=flat-square&labelColor=F9B420"></a>
+  I’m Legitti, based in Europe. From ambient to dubstep, most of my tracks start at the piano.<br>
+  I also build websites and Android apps, and I used to compete in Halo.
 </p>
 
 <p align="center">
-<a href="https://github.com/Legitti/Weather-by-Legitti"><img src="https://raw.githubusercontent.com/Legitti/Weather-by-Legitti/refs/heads/main/docs/images/cover-fc244353a6.png" alt="HTML tutorial"></a>
+  <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="profile/weather.svg" width="49%" alt="Weather by Legitti — Explore the OLED weather app for Android"></a>
+  <a href="https://legitti.com/?track=beautiful_scene"><img src="profile/scene.svg" width="49%" alt="Listen to Beautiful Scene by Legitti"></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://legitti.com/">Legitti.com</a></strong> ·
+  <a href="https://soundcloud.com/Legitti">SoundCloud</a> ·
+  <a href="https://youtube.com/Legitti">YouTube</a> ·
+  <a href="https://instagram.com/Legitti">Instagram</a> ·
+  <a href="https://steamcommunity.com/id/Legitti">Steam</a>
 </p>
