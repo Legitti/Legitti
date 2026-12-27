@@ -18,7 +18,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Legitti/MinimalCordFix"><img src="profile/cord.svg" width="49%" alt="MinimalCordFix — A fix for Gibbu’s Discord theme"></a>
   <a href="https://legitti.com/?track=beautiful_scene"><img src="profile/scene.svg" width="49%" alt="Beautiful Scene — Listen on Legitti.com"></a>
 </p>
 
