@@ -8,8 +8,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="profile/weather.svg" width="49%" alt="Weather by Legitti — Explore the OLED weather app for Android"></a>
-  <a href="https://legitti.com/?track=beautiful_scene"><img src="profile/scene.svg" width="49%" alt="Listen to Beautiful Scene by Legitti"></a>
+  <a href="https://github.com/Legitti/Steam-Queue"><img src="profile/queue.svg" width="49%" alt="Steam Queue — Queue games and set idle timers"></a>
+  <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="profile/weather.svg" width="49%" alt="Weather by Legitti — Hourly and weekly forecasts"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Legitti/qBittorrent-OLED-Gold"><img src="profile/onyx.svg" width="49%" alt="Onyx Gold — OLED theme for qBittorrent"></a>
+  <a href="https://github.com/Legitti/VLC-OLED-Gold"><img src="profile/vlc.svg" width="49%" alt="OLED Gold — VLC skin with gold controls"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Legitti/MinimalCordFix"><img src="profile/cord.svg" width="49%" alt="MinimalCordFix — A fix for Gibbu’s Discord theme"></a>
+  <a href="https://legitti.com/?track=beautiful_scene"><img src="profile/scene.svg" width="49%" alt="Beautiful Scene — Listen on Legitti.com"></a>
 </p>
 
 <p align="center">
