@@ -18,10 +18,6 @@
 </p>
 
 <p align="center">
-  <a href="https://legitti.com/?track=beautiful_scene"><img src="profile/scene.svg" width="49%" alt="Beautiful Scene — Listen on Legitti.com"></a>
-</p>
-
-<p align="center">
   <strong><a href="https://legitti.com/">Legitti.com</a></strong> ·
   <a href="https://soundcloud.com/Legitti">SoundCloud</a> ·
   <a href="https://youtube.com/Legitti">YouTube</a> ·
