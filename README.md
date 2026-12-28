@@ -3,11 +3,6 @@
 </p>
 
 <p align="center">
-  I’m Legitti, based in Europe. From ambient to dubstep, most of my tracks start at the piano.<br>
-  I also build websites and Android apps, and I used to compete in Halo.
-</p>
-
-<p align="center">
   <a href="https://github.com/Legitti/Steam-Queue"><img src="profile/queue.svg" width="49%" alt="Steam Queue — Queue games and set idle timers"></a>
   <a href="https://github.com/Legitti/Weather-by-Legitti"><img src="profile/weather.svg" width="49%" alt="Weather by Legitti — Hourly and weekly forecasts"></a>
 </p>
